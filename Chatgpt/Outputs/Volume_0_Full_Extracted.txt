@@ -1,0 +1,3664 @@
+
+
+
+
+
+Claim offer
+
+Volume 0 - The SCSIC Constitution
+Part VI - Enterprise Capability Model (ECM)
+Chapter 7 - Enterprise Capability Architecture
+7.1 Purpose
+The Enterprise Capability Model (ECM) defines what SCSIC must always be capable of doing, irrespective of:
+
+organisational structure;
+
+technology platform;
+
+staffing model;
+
+AI model;
+
+geography; or
+
+commercial offering.
+
+Capabilities are constitutional assets.
+
+Projects merely exercise capabilities.
+
+Organisational charts may change.
+
+Capabilities should evolve slowly.
+
+7.2 Capability Classification
+Every enterprise capability belongs to one of seven constitutional layers.
+
+Layer	Purpose
+Constitutional	Govern the institution
+Strategic	Determine long-term direction
+Core Business	Deliver institutional value
+Knowledge	Create and preserve intelligence
+AI	Augment institutional capability
+Enterprise Services	Enable operations
+Infrastructure	Support all capabilities
+No capability shall exist outside these layers.
+
+Chapter 8 - Constitutional Capabilities
+Capability Group A - Constitutional Governance
+Purpose:
+
+Govern the institution.
+
+Capabilities include:
+
+Constitutional Management
+
+Enterprise Governance
+
+Enterprise Architecture
+
+Strategic Planning
+
+Policy Management
+
+Quality Management
+
+Audit
+
+Risk Management
+
+Compliance
+
+Ethics
+
+Decision Governance
+
+Outputs:
+
+constitutional amendments
+
+governance standards
+
+enterprise policies
+
+decision registers
+
+Capability Group B - Strategic Intelligence
+Purpose:
+
+Generate actionable intelligence.
+
+Capabilities:
+
+Country Intelligence
+
+Ministry Intelligence
+
+Project Intelligence
+
+Sector Intelligence
+
+Infrastructure Intelligence
+
+PPP Intelligence
+
+Investment Intelligence
+
+DFI Intelligence
+
+Macroeconomic Intelligence
+
+Political Economy Intelligence
+
+Regulatory Intelligence
+
+Trade Intelligence
+
+Customs Intelligence
+
+Budget Intelligence
+
+Geospatial Intelligence
+
+These capabilities collectively form the institutional intelligence engine.
+
+Capability Group C - Advisory
+Purpose:
+
+Convert intelligence into decisions.
+
+Capabilities:
+
+Executive Advisory
+
+Transaction Advisory
+
+PPP Advisory
+
+Infrastructure Advisory
+
+Capital Raising
+
+Consortium Development
+
+Due Diligence
+
+Strategic Reviews
+
+Investment Screening
+
+Programme Design
+
+Outputs become commercial consulting services.
+
+Capability Group D - Knowledge
+Purpose:
+
+Create institutional memory.
+
+Capabilities:
+
+Research
+
+Data Acquisition
+
+Evidence Verification
+
+Knowledge Engineering
+
+Ontology Management
+
+Metadata Management
+
+Version Control
+
+Documentation
+
+Template Management
+
+Lessons Learned
+
+Knowledge management is constitutionally recognised as a production capability rather than administrative support.
+
+Capability Group E - AI
+Purpose:
+
+Multiply institutional capacity.
+
+Capabilities:
+
+AI Research
+
+AI Review
+
+AI Verification
+
+AI Red Team
+
+AI Automation
+
+AI Prompt Engineering
+
+AI Quality Assurance
+
+AI Knowledge Extraction
+
+AI Workflow Orchestration
+
+AI Governance
+
+These extend and formalise the AI governance principles already defined in the SSOT. 
+
+
+Capability Group F - Enterprise Operations
+Purpose:
+
+Operate the institution.
+
+Capabilities:
+
+Finance
+
+Procurement
+
+Recruitment
+
+Vendor Management
+
+Commercial Operations
+
+Marketing
+
+Client Management
+
+Project Portfolio Management
+
+Internal Communications
+
+Asset Management
+
+Capability Group G - Enterprise Technology
+Purpose:
+
+Provide digital infrastructure.
+
+Capabilities:
+
+Enterprise Platforms
+
+Identity Management
+
+Cybersecurity
+
+Cloud Infrastructure
+
+APIs
+
+Integration
+
+Data Platforms
+
+DevSecOps
+
+Backup
+
+Disaster Recovery
+
+Technology exists solely to enable business capability.
+
+Chapter 9 - Capability Maturity Model
+Every capability shall be assessed using a five-level maturity framework.
+
+Level	Description
+Level 1	Ad hoc
+Level 2	Repeatable
+Level 3	Standardised
+Level 4	Managed
+Level 5	Optimised & AI-enabled
+Every workstream shall identify:
+
+current maturity;
+
+target maturity;
+
+improvement roadmap;
+
+automation opportunities.
+
+Chapter 10 - Capability Ownership
+Every capability must have:
+
+Enterprise Owner
+
+Responsible for long-term development.
+
+Operational Owner
+
+Responsible for execution.
+
+Knowledge Owner
+
+Responsible for documentation.
+
+AI Owner
+
+Responsible for automation.
+
+Architecture Owner
+
+Responsible for enterprise consistency.
+
+Quality Owner
+
+Responsible for assurance.
+
+No capability may exist without an identified constitutional owner.
+
+Part VII - Enterprise Operating Model (EOM)
+Chapter 11 - Operating Philosophy
+SCSIC operates as an Intelligence Production System.
+
+The operating model consists of five continuous loops.
+
+Observe
+
+↓
+
+Acquire
+
+↓
+
+Verify
+
+↓
+
+Analyse
+
+↓
+
+Advise
+
+↓
+
+Decide
+
+↓
+
+Learn
+
+↓
+
+Improve
+
+↓
+
+Observe
+Unlike conventional consulting firms, knowledge generated in one engagement permanently strengthens future engagements.
+
+Every completed assignment therefore increases enterprise capability.
+
+Chapter 12 - Institutional Operating System
+The institution functions through nine interacting operating systems.
+
+Operating System 1
+Governance System
+
+Controls:
+
+policies;
+
+authority;
+
+constitutional compliance.
+
+Operating System 2
+Knowledge System
+
+Produces:
+
+research;
+
+intelligence;
+
+evidence;
+
+institutional memory.
+
+Operating System 3
+Delivery System
+
+Produces:
+
+reports;
+
+advisory;
+
+databases;
+
+client outputs.
+
+Operating System 4
+AI System
+
+Coordinates:
+
+specialised AI agents;
+
+workflow automation;
+
+quality review;
+
+orchestration.
+
+Operating System 5
+Commercial System
+
+Generates:
+
+subscriptions;
+
+advisory engagements;
+
+licensing;
+
+strategic partnerships.
+
+This operationalises the Open-Core commercial strategy already defined in the SSOT. 
+
+
+Operating System 6
+Learning System
+
+Captures:
+
+lessons learned;
+
+reusable methods;
+
+updated standards.
+
+Operating System 7
+Innovation System
+
+Evaluates:
+
+emerging technologies;
+
+new analytical methods;
+
+product ideas.
+
+Operating System 8
+Risk System
+
+Continuously monitors:
+
+strategic risk;
+
+operational risk;
+
+cybersecurity;
+
+AI governance;
+
+legal exposure;
+
+knowledge loss;
+
+technical debt.
+
+This extends the SSOT's Technical Debt Register into a broader enterprise risk capability. 
+
+
+Operating System 9
+Improvement System
+
+Continuously evaluates:
+
+automation candidates;
+
+cost reduction;
+
+process optimisation;
+
+institutional efficiency.
+
+Chapter 13 - Enterprise Value Chain
+The constitutional value chain defines how SCSIC creates value.
+
+Raw Data
+
+↓
+
+Evidence
+
+↓
+
+Verified Knowledge
+
+↓
+
+Structured Intelligence
+
+↓
+
+Strategic Insight
+
+↓
+
+Decision Support
+
+↓
+
+Implementation Guidance
+
+↓
+
+Institutional Learning
+
+↓
+
+Commercial Products
+Every activity must contribute to at least one stage.
+
+Activities with no measurable contribution should be redesigned or retired.
+
+Chapter 14 - Enterprise Work Product Taxonomy
+All enterprise outputs fall within one of twelve constitutional asset classes:
+
+Constitutions
+
+Standards
+
+Architectures
+
+Frameworks
+
+Operating Manuals
+
+Intelligence Databases
+
+Advisory Deliverables
+
+Templates
+
+AI Assets
+
+Automation Assets
+
+Learning Assets
+
+Commercial Products
+
+Each asset class shall have defined metadata, ownership, review cycles and version control.
+
+Chapter 15 - Institutional Lifecycle
+Every constitutional asset follows a controlled lifecycle:
+
+Concept
+
+↓
+
+Design
+
+↓
+
+Draft
+
+↓
+
+Evidence Collection
+
+↓
+
+Verification
+
+↓
+
+Peer Review
+
+↓
+
+AI Review
+
+↓
+
+Red Team Review
+
+↓
+
+Approval
+
+↓
+
+Publication
+
+↓
+
+Operational Use
+
+↓
+
+Continuous Maintenance
+
+↓
+
+Archival (Superseded)
+This expands the project lifecycle already defined in the SSOT into a mandatory governance lifecycle for every enterprise asset. 
+
+
+Constitutional Review
+VF: The SSOT already defines core operating principles, lifecycle governance, AI governance, knowledge management and commercialisation. Volume 0 elevates these into enterprise-wide constitutional capabilities and operating systems while maintaining backward compatibility.
+
+SR: The next section should establish the Enterprise Governance Structure, including constitutional roles, decision rights, governance councils, architecture review processes, AI oversight and knowledge stewardship. This will complete the institutional governance layer before progressing into the Enterprise Reference Architecture viewpoints and Master Handover Dossier.
+
+EG: Quantitative capability maturity metrics and KPIs remain to be defined. These should be incorporated into a future "Enterprise Performance Management Framework" chapter to provide measurable governance across all workstreams.
+
+Can this become a repeatable system, reusable asset or commercial product? Yes. The Enterprise Capability Model and Enterprise Operating Model are intentionally vendor-neutral and sector-agnostic, allowing them to serve as a constitutional operating system for future sovereign intelligence platforms, corporate intelligence centres and advisory practices.
+
+
+continue and let me know only when I have to open a new chat window for context transfer. Also let me know when it is finished and do not proceed further. remember this and commit to it. no need to provide additional description of it, but simply continue now
+
+Volume 0 - The SCSIC Constitution
+Part VIII - Constitutional Governance Framework
+Chapter 16 - Governance Philosophy
+16.1 Purpose
+Governance exists to ensure that SCSIC remains:
+
+institution-led rather than personality-led;
+
+evidence-led rather than opinion-led;
+
+architecture-led rather than technology-led;
+
+continuously improving rather than static.
+
+Governance shall enable innovation while preventing institutional fragmentation.
+
+Its purpose is not bureaucracy.
+
+Its purpose is preserving long-term institutional integrity.
+
+16.2 Governance Objectives
+The constitutional governance framework shall ensure:
+
+strategic continuity;
+
+architectural consistency;
+
+accountable decision-making;
+
+controlled institutional evolution;
+
+transparent authority;
+
+auditable decisions;
+
+responsible AI usage;
+
+preservation of institutional knowledge.
+
+16.3 Governance Layers
+Governance operates through six constitutional levels.
+
+Constitutional Governance
+Defines institutional identity.
+
+Strategic Governance
+Defines long-term priorities.
+
+Enterprise Governance
+Defines enterprise-wide standards.
+
+Operational Governance
+Defines execution controls.
+
+Project Governance
+Defines delivery.
+
+Technical Governance
+Defines implementation.
+
+Each level inherits authority from the level above.
+
+Chapter 17 - Constitutional Decision Rights
+Every institutional decision shall belong to one of six authority classes.
+
+Decision Type	Constitutional Authority
+Mission & Constitution	Founder / Constitutional Board
+Enterprise Architecture	Enterprise Architecture Council
+Knowledge Standards	Knowledge Council
+AI Governance	AI Governance Council
+Commercial Strategy	Executive Committee
+Operational Delivery	Workstream Leadership
+No authority may exercise powers outside its constitutional remit.
+
+Chapter 18 - Governance Bodies
+Constitutional Board
+The Constitutional Board safeguards the institution.
+
+Responsibilities include:
+
+constitutional amendments;
+
+mission preservation;
+
+institutional succession;
+
+strategic direction;
+
+constitutional interpretation.
+
+The Board changes rarely.
+
+Its role is stewardship.
+
+Executive Committee
+Responsible for enterprise management.
+
+Typical responsibilities:
+
+annual priorities;
+
+commercial strategy;
+
+partnerships;
+
+financial sustainability;
+
+portfolio oversight.
+
+Enterprise Architecture Council
+Responsible for:
+
+enterprise architecture;
+
+capability architecture;
+
+technology principles;
+
+interoperability;
+
+enterprise modelling;
+
+architecture compliance.
+
+No significant architectural decision may bypass this council.
+
+Knowledge Council
+Responsible for:
+
+evidence standards;
+
+research quality;
+
+taxonomy;
+
+ontology;
+
+metadata;
+
+knowledge governance;
+
+institutional memory.
+
+The Knowledge Council protects the intellectual capital of SCSIC.
+
+AI Governance Council
+Responsible for:
+
+AI safety;
+
+AI quality;
+
+prompt standards;
+
+model evaluation;
+
+AI ethics;
+
+automation governance;
+
+AI workforce design.
+
+The Council ensures that AI remains governed rather than autonomous.
+
+This formalises and extends the AI governance concepts already established in the SSOT. 
+
+
+Security & Risk Council
+Responsible for:
+
+cybersecurity;
+
+enterprise resilience;
+
+disaster recovery;
+
+business continuity;
+
+enterprise risk;
+
+information security.
+
+Commercial Advisory Council
+Responsible for:
+
+product strategy;
+
+monetisation;
+
+licensing;
+
+client offerings;
+
+ecosystem partnerships.
+
+Chapter 19 - Enterprise Roles
+The institution distinguishes between constitutional roles and operational roles.
+
+Constitutional Roles
+Remain permanent.
+
+Examples include:
+
+Founder
+
+Managing Partner
+
+Chief Enterprise Architect
+
+Chief Knowledge Officer
+
+Chief AI Officer
+
+Chief Information Officer
+
+Chief Risk Officer
+
+Chief Commercial Officer
+
+Chief Research Officer
+
+Operational Roles
+May change over time.
+
+Examples include:
+
+Programme Manager
+
+Sector Lead
+
+Research Analyst
+
+Investment Analyst
+
+PPP Specialist
+
+Software Engineer
+
+Prompt Engineer
+
+Data Engineer
+
+Automation Engineer
+
+GIS Specialist
+
+Financial Modeller
+
+Consultant
+
+AI Constitutional Roles
+AI becomes a governed institutional participant.
+
+Permanent AI constitutional roles include:
+
+AI Executive Advisor
+
+AI Enterprise Architect
+
+AI Research Analyst
+
+AI Verification Analyst
+
+AI Knowledge Engineer
+
+AI Red Team
+
+AI Quality Reviewer
+
+AI Automation Engineer
+
+AI Documentation Specialist
+
+AI Intelligence Analyst
+
+AI Programme Coordinator
+
+AI Risk Reviewer
+
+AI Policy Reviewer
+
+Each AI role shall possess:
+
+constitutional purpose;
+
+authority limits;
+
+escalation rules;
+
+performance indicators;
+
+review procedures.
+
+Chapter 20 - Decision Governance
+Every constitutional decision follows the same governance model.
+
+Issue
+
+↓
+
+Evidence
+
+↓
+
+Analysis
+
+↓
+
+Recommendation
+
+↓
+
+Review
+
+↓
+
+Approval
+
+↓
+
+Implementation
+
+↓
+
+Monitoring
+
+↓
+
+Lessons Learned
+
+↓
+
+Knowledge Base Update
+A decision is incomplete until institutional knowledge has been updated.
+
+Chapter 21 - Constitutional Review Process
+Every constitutional component shall be reviewed according to the following cadence.
+
+Asset	Review Frequency
+Constitution	Annual
+Enterprise Architecture	Quarterly
+Standards	Quarterly
+AI Governance	Monthly
+Risk Register	Monthly
+Knowledge Taxonomy	Quarterly
+Technology Standards	Quarterly
+Commercial Strategy	Quarterly
+Capability Model	Six-monthly
+Emergency constitutional reviews may occur when significant external changes affect institutional integrity.
+
+Part IX - Enterprise Reference Architecture (ERA)
+Chapter 22 - Purpose of the Enterprise Reference Architecture
+The Enterprise Reference Architecture (ERA) provides the permanent blueprint that unifies all current and future SCSIC workstreams.
+
+Its objectives are to:
+
+eliminate architectural duplication;
+
+improve interoperability;
+
+accelerate future development;
+
+enable AI orchestration;
+
+support sovereign-scale intelligence platforms;
+
+maintain enterprise consistency.
+
+Every future volume, platform and application shall map explicitly to the ERA.
+
+Chapter 23 - Architecture Domains
+The ERA is organised into ten integrated viewpoints.
+
+1. Strategy View
+Defines mission, objectives and outcomes.
+
+2. Capability View
+Defines enterprise capabilities.
+
+3. Organisation View
+Defines governance, roles and responsibilities.
+
+4. Business Process View
+Defines enterprise workflows.
+
+5. Information View
+Defines data, metadata, taxonomies, ontologies and knowledge models.
+
+6. Application View
+Defines software services and application interactions.
+
+7. AI View
+Defines AI roles, orchestration, human oversight and quality assurance.
+
+8. Technology View
+Defines infrastructure, cloud, networking, integration and platforms.
+
+9. Security View
+Defines identity, access control, cybersecurity, resilience and recovery.
+
+10. Evolution View
+Defines continuous improvement, architectural debt management, innovation and roadmap governance.
+
+Chapter 24 - Constitutional Architectural Principles
+Every architectural decision shall satisfy the following principles.
+
+Modular by design.
+
+Loosely coupled.
+
+Strongly governed.
+
+Vendor independent.
+
+AI compatible.
+
+API first.
+
+Database centric.
+
+Metadata driven.
+
+Secure by default.
+
+Automation ready.
+
+Observable.
+
+Fully documented.
+
+These principles expand upon the open-source preference, modularity and LLM-first architecture already established in the SSOT while remaining implementation-agnostic. 
+
+
+Chapter 25 - Enterprise Architecture Compliance
+Every new workstream shall demonstrate compliance against the ERA by documenting:
+
+affected capabilities;
+
+affected data domains;
+
+affected applications;
+
+governance impacts;
+
+AI impacts;
+
+security impacts;
+
+integration requirements;
+
+reuse opportunities;
+
+architectural risks;
+
+technical debt implications.
+
+No major workstream should commence without an architecture compliance assessment.
+
+Constitutional Review
+VF: The constitutional governance model now establishes enduring authority structures, enterprise decision rights and reference architecture viewpoints while remaining aligned with the governance philosophy, AI principles and knowledge management already documented in the SSOT.
+
+SR: The next major section should be the Master Handover Dossier, consolidating programme history, workstream catalogue, volume index, dependency map, document taxonomy, AI operating instructions, onboarding guidance and continuation protocols into a single constitutional reference. This will transform Volume 0 into the definitive entry point for any future human or AI contributor before concluding with enterprise appendices and constitutional annexes.
+
+
+continue
+
+Volume 0 - The SCSIC Constitution
+Part X - Master Handover Dossier
+Chapter 26 - Purpose of the Master Handover Dossier
+The Master Handover Dossier is the permanent institutional onboarding package for every future contributor.
+
+It ensures that no future human, AI model or external consultant is required to reconstruct institutional knowledge from historical conversations.
+
+Instead, every contributor should understand:
+
+why SCSIC exists;
+
+how it is governed;
+
+how it is organised;
+
+what has already been completed;
+
+what remains outstanding;
+
+where authoritative information resides;
+
+how new work integrates into the enterprise.
+
+The dossier therefore functions as the constitutional "entry point" to the institution.
+
+Chapter 27 - Institutional Identity
+Official Name
+Saad Capital Strategic Intelligence Centre (SCSIC)
+
+Constitutional Purpose
+To design, operate and continuously improve AI-enabled strategic intelligence capabilities supporting infrastructure, investment, government advisory, capital mobilisation and institutional decision-making.
+
+Foundational Philosophy
+The institution shall always prioritise:
+
+evidence;
+
+architecture;
+
+institutional memory;
+
+automation;
+
+scalability;
+
+commercial sustainability;
+
+public value.
+
+Flagship Programme
+Bangladesh National Investment & Project Intelligence Platform (BNIPIP)
+
+BNIPIP is recognised as:
+
+The first sovereign implementation of the SCSIC Enterprise Reference Architecture.
+
+Future national platforms should reuse the same constitutional architecture wherever practical.
+
+Chapter 28 - Institutional Timeline
+The constitutional evolution of SCSIC is organised into distinct generations.
+
+Generation I - Concept Formation
+Established the strategic vision.
+
+Defined the institutional mission.
+
+Identified long-term market positioning.
+
+Generation II - BNIPIP Foundation
+Established:
+
+project intelligence;
+
+investment intelligence;
+
+government intelligence;
+
+PPP intelligence;
+
+data architecture;
+
+programme governance.
+
+Generation III - Enterprise Expansion
+Established:
+
+Enterprise Engineering Framework;
+
+solution architecture;
+
+cybersecurity;
+
+AI governance;
+
+operating model;
+
+enterprise engineering.
+
+Generation IV - Constitutional Era
+Introduced:
+
+Volume 0;
+
+constitutional governance;
+
+enterprise capability model;
+
+enterprise reference architecture;
+
+institutional governance;
+
+master handover framework.
+
+Generation V - Future Institutional Platform
+Will introduce:
+
+multi-country intelligence platforms;
+
+sovereign deployments;
+
+AI workforce orchestration;
+
+enterprise knowledge graph;
+
+autonomous intelligence pipelines;
+
+commercial SaaS products.
+
+Chapter 29 - Programme Structure
+The constitutional programme consists of five permanent portfolios.
+
+Portfolio A
+Institutional Governance
+
+Contains:
+
+Constitution
+
+Standards
+
+Enterprise Architecture
+
+Governance Manuals
+
+Portfolio B
+Strategic Intelligence
+
+Contains:
+
+BNIPIP
+
+Country Platforms
+
+Sector Platforms
+
+Intelligence Databases
+
+Portfolio C
+Enterprise Operations
+
+Contains:
+
+AI Operations
+
+Knowledge Management
+
+Commercial Operations
+
+Internal Platforms
+
+Portfolio D
+Technology
+
+Contains:
+
+Enterprise Applications
+
+AI Platforms
+
+Automation
+
+Infrastructure
+
+Cybersecurity
+
+Portfolio E
+Innovation
+
+Contains:
+
+Research
+
+Product Development
+
+Emerging Technologies
+
+Experimental AI
+
+Chapter 30 - Workstream Register
+Every constitutional workstream shall be registered before commencement.
+
+Each workstream shall maintain:
+
+Workstream Identifier
+
+Title
+
+Purpose
+
+Sponsor
+
+Lead
+
+Architecture Dependencies
+
+Enterprise Capabilities
+
+Outputs
+
+Current Status
+
+Completion Percentage
+
+Quality Rating
+
+Next Review Date
+
+Related Volumes
+
+Lessons Learned
+
+Automation Opportunities
+
+Commercialisation Opportunities
+
+No workstream may exist outside the constitutional register.
+
+Chapter 31 - Volume Register
+Volume numbering shall become permanent.
+
+Indicative structure:
+
+Volume 0
+
+Constitution
+
+Volume I
+
+National Strategic Context
+
+Volume II
+
+Investment Intelligence
+
+Volume III
+
+Project Intelligence
+
+Volume IV
+
+Sector Intelligence
+
+Volume V
+
+PPP Intelligence
+
+Volume VI
+
+Capital Mobilisation
+
+Volume VII
+
+Implementation Framework
+
+Volume VIII
+
+Knowledge Systems
+
+Volume IX
+
+AI & Automation
+
+Volume X
+
+Commercialisation
+
+Volume XI
+
+Enterprise Operating Manual
+
+Volume XII
+
+Enterprise Engineering Framework
+
+Volume XIII onwards
+
+Future constitutional expansions.
+
+Existing completed volumes remain valid unless formally superseded by constitutional amendment.
+
+Chapter 32 - Enterprise Knowledge Taxonomy
+Institutional knowledge shall be classified into eight constitutional domains.
+
+Strategic Knowledge
+
+Government Knowledge
+
+Investment Knowledge
+
+Technical Knowledge
+
+Commercial Knowledge
+
+Operational Knowledge
+
+AI Knowledge
+
+Institutional Knowledge
+
+Each knowledge object shall possess mandatory metadata.
+
+Required metadata includes:
+
+owner;
+
+creation date;
+
+version;
+
+evidence status;
+
+confidence level;
+
+review frequency;
+
+related capabilities;
+
+related workstreams;
+
+constitutional dependency.
+
+Chapter 33 - AI Contributor Onboarding
+Every AI model joining the programme shall first understand:
+
+Institutional Mission
+
+↓
+
+Constitution
+
+↓
+
+Enterprise Architecture
+
+↓
+
+Governance
+
+↓
+
+Knowledge Taxonomy
+
+↓
+
+Relevant Workstream
+
+↓
+
+Assigned Role
+
+↓
+
+Quality Standards
+
+↓
+
+Output Requirements
+
+↓
+
+Review Process
+
+↓
+
+Continuous Learning
+
+AI systems shall never begin implementation without understanding constitutional context.
+
+Chapter 34 - Human Contributor Onboarding
+Every human contributor shall complete onboarding covering:
+
+Institutional Vision
+
+Enterprise Architecture
+
+Knowledge Standards
+
+Evidence Classification
+
+AI Collaboration
+
+Governance
+
+Information Security
+
+Version Control
+
+Quality Assurance
+
+Documentation Standards
+
+Architecture Compliance
+
+Chapter 35 - Knowledge Continuity Protocol
+Institutional continuity shall never depend upon individual memory.
+
+Accordingly:
+
+Every important decision shall be documented.
+
+Every framework shall be version controlled.
+
+Every major architectural change shall be justified.
+
+Every lesson learned shall become institutional knowledge.
+
+Every reusable method shall become a standard.
+
+Every completed project shall improve future projects.
+
+This principle transforms project delivery into institutional capability accumulation.
+
+Chapter 36 - AI Continuation Protocol
+Whenever work transfers between AI models or conversations, the following constitutional artefacts shall be considered authoritative in descending order:
+
+Volume 0 - Constitution.
+
+Constitutional Amendments.
+
+Enterprise Standards.
+
+Enterprise Architecture.
+
+Master Handover Dossier.
+
+Relevant Volume.
+
+Relevant Workstream.
+
+Current Working Draft.
+
+Continuation shall preserve:
+
+numbering;
+
+terminology;
+
+architectural consistency;
+
+governance;
+
+evidence discipline;
+
+reusable assets.
+
+No continuation shall restart analysis already incorporated into constitutional knowledge unless new evidence requires revision.
+
+Chapter 37 - Constitutional Completion Criteria
+A constitutional document shall be considered complete only when it satisfies all of the following:
+
+internally consistent;
+
+enterprise aligned;
+
+implementation independent;
+
+AI compatible;
+
+commercially reusable;
+
+fully governed;
+
+version controlled;
+
+architecturally coherent;
+
+auditable;
+
+maintainable.
+
+Completion is therefore a governance decision rather than an editorial one.
+
+Constitutional Review
+VF: Volume 0 now contains the foundational constitutional narrative, enterprise philosophy, governance framework, capability model, operating model, enterprise reference architecture and the core Master Handover Dossier.
+
+SR: The remaining major sections should focus on:
+
+Enterprise Information Architecture.
+
+Enterprise Knowledge Graph & Semantic Model.
+
+Enterprise Data Governance.
+
+Enterprise AI Reference Model.
+
+Enterprise Security & Trust Architecture.
+
+Enterprise Performance Management Framework.
+
+Constitutional Appendices and Annexes (including glossary, acronyms, document taxonomy, RACI, maturity models and amendment log).
+
+These will complete Volume 0 as the supreme governing reference for all future SCSIC and BNIPIP work.
+
+
+continue
+
+Volume 0 - The SCSIC Constitution
+Part XI - Enterprise Information Architecture (EIA)
+Chapter 38 - Purpose
+Information is the constitutional foundation upon which intelligence is built.
+
+Technology processes information.
+
+People interpret information.
+
+AI augments information.
+
+Only governed information becomes trusted intelligence.
+
+Accordingly, the Enterprise Information Architecture (EIA) defines how every information asset within SCSIC shall be structured, related, governed and evolved.
+
+The EIA is technology-independent.
+
+It governs information irrespective of storage platform, database, document management system or AI model.
+
+Chapter 39 - Information Philosophy
+The institution recognises six progressively valuable information states.
+
+Raw Data
+
+↓
+
+Processed Data
+
+↓
+
+Information
+
+↓
+
+Verified Knowledge
+
+↓
+
+Strategic Intelligence
+
+↓
+
+Institutional Wisdom
+The constitutional objective is to maximise the proportion of enterprise assets residing within the upper three levels.
+
+Chapter 40 - Enterprise Information Domains
+Every information object belongs to one primary constitutional domain.
+
+Domain A - Corporate Information
+Examples
+
+Governance
+
+Finance
+
+Human Resources
+
+Legal
+
+Procurement
+
+Partnerships
+
+Domain B - Strategic Information
+Examples
+
+National Strategies
+
+Vision Documents
+
+Policy Frameworks
+
+Investment Priorities
+
+Domain C - Government Information
+Examples
+
+Ministries
+
+Agencies
+
+Authorities
+
+Legislation
+
+Public Finance
+
+Budget
+
+The Bangladesh Budget shall remain a constitutional reference dataset for BNIPIP implementations. 
+
+
+Domain D - Investment Information
+Examples
+
+Investors
+
+Funds
+
+DFIs
+
+Sovereign Wealth Funds
+
+Commercial Banks
+
+Export Credit Agencies
+
+Domain E - Infrastructure Information
+Examples
+
+Projects
+
+Corridors
+
+Utilities
+
+Energy
+
+Transport
+
+ICT
+
+Water
+
+Domain F - Commercial Information
+Examples
+
+Companies
+
+Supply Chains
+
+Markets
+
+Trade
+
+Industries
+
+Domain G - Knowledge Information
+Examples
+
+Research Papers
+
+Standards
+
+Templates
+
+Methodologies
+
+Lessons Learned
+
+Domain H - Technical Information
+Examples
+
+Applications
+
+APIs
+
+Architecture
+
+Infrastructure
+
+Networks
+
+Cybersecurity
+
+Chapter 41 - Enterprise Master Data
+Master Data represents stable institutional entities.
+
+Every master entity shall possess a globally unique identifier.
+
+Core constitutional master entities include:
+
+Countries
+
+Administrative Regions
+
+Government Bodies
+
+Projects
+
+Investors
+
+Companies
+
+Infrastructure Assets
+
+Funding Programmes
+
+PPP Models
+
+Legal Instruments
+
+Development Partners
+
+Consultants
+
+Standards
+
+Volumes
+
+Workstreams
+
+Capabilities
+
+Applications
+
+AI Agents
+
+Knowledge Assets
+
+Master Data shall always be authoritative.
+
+Reports must reference Master Data rather than duplicate it.
+
+This reinforces the Single Source of Truth principle already established within the SSOT. 
+
+
+Chapter 42 - Reference Data
+Reference Data provides controlled vocabularies.
+
+Examples include:
+
+Currencies
+
+Languages
+
+Economic Sectors
+
+Procurement Methods
+
+PPP Models
+
+Risk Categories
+
+Evidence Levels
+
+Document Types
+
+Project Status
+
+Funding Types
+
+Technology Standards
+
+Taxonomies
+
+Reference Data shall be centrally governed.
+
+Chapter 43 - Transactional Information
+Transactional information records institutional activity.
+
+Examples include:
+
+Research Tasks
+
+Evidence Reviews
+
+Investment Assessments
+
+AI Reviews
+
+Architecture Reviews
+
+Project Updates
+
+Decision Records
+
+Risk Reviews
+
+Quality Reviews
+
+Automation Requests
+
+Transactions remain historical.
+
+They shall never overwrite Master Data.
+
+Chapter 44 - Intelligence Objects
+An Intelligence Object is the smallest reusable unit of institutional intelligence.
+
+Every Intelligence Object shall contain:
+
+Identifier
+
+Title
+
+Summary
+
+Classification
+
+Evidence Sources
+
+Confidence Rating
+
+Author
+
+Reviewer
+
+Creation Date
+
+Last Review
+
+Related Capabilities
+
+Related Projects
+
+Related Entities
+
+Related Risks
+
+Strategic Importance
+
+Automation Status
+
+Commercial Value
+
+Intelligence Objects become the building blocks for future AI reasoning.
+
+Chapter 45 - Knowledge Objects
+Knowledge differs from intelligence.
+
+Knowledge captures understanding.
+
+Intelligence supports decisions.
+
+Knowledge Objects include:
+
+Methodologies
+
+Frameworks
+
+Playbooks
+
+Templates
+
+Architectures
+
+Policies
+
+Operating Procedures
+
+Decision Models
+
+Algorithms
+
+Ontologies
+
+Every Knowledge Object shall possess lifecycle governance.
+
+Part XII - Enterprise Semantic & Knowledge Architecture
+Chapter 46 - Enterprise Knowledge Graph
+SCSIC shall progressively evolve into a Knowledge Graph rather than a document repository.
+
+The constitutional Knowledge Graph shall connect:
+
+Countries
+
+↓
+
+Government
+
+↓
+
+Policies
+
+↓
+
+Projects
+
+↓
+
+Investments
+
+↓
+
+Investors
+
+↓
+
+Companies
+
+↓
+
+Infrastructure
+
+↓
+
+Contracts
+
+↓
+
+Funding
+
+↓
+
+Consultants
+
+↓
+
+Risks
+
+↓
+
+Outcomes
+
+↓
+
+Lessons Learned
+
+↓
+
+Knowledge Assets
+
+↓
+
+AI Models
+
+↓
+
+Future Recommendations
+
+Every relationship becomes a reusable institutional asset.
+
+Chapter 47 - Constitutional Ontology
+The constitutional ontology defines enterprise meaning.
+
+Examples:
+
+A Ministry
+
+owns
+
+Projects.
+
+Projects
+
+require
+
+Funding.
+
+Funding
+
+originates from
+
+Investors.
+
+Investors
+
+evaluate
+
+Projects.
+
+Projects
+
+generate
+
+Economic Outcomes.
+
+Economic Outcomes
+
+support
+
+National Development.
+
+These semantic relationships become machine-readable.
+
+Chapter 48 - Enterprise Metadata Standard
+Every constitutional information object shall possess mandatory metadata.
+
+Minimum fields include:
+
+Unique Identifier
+
+Object Type
+
+Owner
+
+Steward
+
+Version
+
+Evidence Status
+
+Classification
+
+Security Level
+
+Review Cycle
+
+Lifecycle Status
+
+Constitutional Dependency
+
+Related Capabilities
+
+Related Workstreams
+
+Commercial Potential
+
+Automation Potential
+
+Without metadata, information cannot become institutional knowledge.
+
+Chapter 49 - Enterprise Taxonomy
+Taxonomy organises knowledge.
+
+Ontology explains relationships.
+
+Both are constitutionally mandatory.
+
+The enterprise taxonomy shall remain hierarchical.
+
+Illustrative example:
+
+Strategic Intelligence
+
+→ Government Intelligence
+
+→ Ministry Intelligence
+
+→ Ministry of Finance
+
+→ National Budget
+
+→ Fiscal Measures
+
+→ Investment Incentives
+
+→ Infrastructure Allocation
+
+The constitutional taxonomy shall remain stable.
+
+Frequent restructuring shall be avoided.
+
+Chapter 50 - Knowledge Lifecycle
+Every knowledge asset follows the same constitutional lifecycle.
+
+Creation
+
+↓
+
+Evidence Collection
+
+↓
+
+Verification
+
+↓
+
+Classification
+
+↓
+
+Approval
+
+↓
+
+Publication
+
+↓
+
+Operational Use
+
+↓
+
+Continuous Review
+
+↓
+
+Superseded
+
+↓
+
+Archived
+Knowledge shall never be deleted.
+
+Historical versions remain part of institutional memory.
+
+Chapter 51 - Knowledge Reuse Framework
+Every new deliverable shall answer:
+
+Does this already exist?
+
+Can this be reused?
+
+Can this become reusable?
+
+Can this become structured data?
+
+Can AI consume this?
+
+Can clients consume this?
+
+Can this become a product?
+
+Knowledge duplication shall be treated as architectural debt.
+
+Chapter 52 - Enterprise Knowledge Services
+The institution shall provide reusable knowledge services.
+
+Examples include:
+
+Research Service
+
+Evidence Service
+
+Project Intelligence Service
+
+Investment Intelligence Service
+
+Government Intelligence Service
+
+AI Knowledge Service
+
+Knowledge Verification Service
+
+Ontology Service
+
+Semantic Search Service
+
+Document Generation Service
+
+Each service shall expose governed interfaces suitable for future API integration.
+
+Constitutional Review
+VF: The existing SSOT establishes a strong "Single Source of Truth" philosophy and identifies future Retrieval-Augmented Generation (RAG), structured repositories and AI knowledge management as strategic directions. Volume 0 elevates these into a comprehensive Enterprise Information and Semantic Architecture. 
+
+
+SR: The next section should define the Enterprise AI Reference Model, including AI workforce architecture, orchestration patterns, model governance, memory architecture, prompt governance, validation pipelines and human-AI collaboration. This will provide the constitutional blueprint for every AI system operating within SCSIC and prepare the way for the concluding performance, security and constitutional annex sections.
+
+
+continue
+
+Volume 0 - The SCSIC Constitution
+Part XIII - Enterprise AI Reference Model (EARM)
+Chapter 53 - Constitutional Purpose of Artificial Intelligence
+Artificial Intelligence is constitutionally recognised as an institutional capability rather than a software application.
+
+Its purpose is to extend human capability while preserving human accountability.
+
+AI shall:
+
+accelerate research;
+
+improve analytical quality;
+
+reduce repetitive work;
+
+preserve institutional knowledge;
+
+improve decision support;
+
+strengthen organisational resilience.
+
+AI shall not replace constitutional authority.
+
+Final accountability always remains with authorised governance bodies.
+
+Chapter 54 - AI Constitutional Principles
+Every AI capability operating within SCSIC shall comply with the following constitutional principles.
+
+Principle 1 - Human Authority
+AI may recommend.
+
+Humans approve.
+
+Principle 2 - Evidence Before Generation
+AI outputs should preferentially originate from:
+
+Verified Data
+
+↓
+
+Knowledge Repository
+
+↓
+
+Enterprise Knowledge Graph
+
+↓
+
+Authoritative External Sources
+
+↓
+
+Foundation Model Reasoning
+
+Generation without evidence shall be explicitly identified.
+
+Principle 3 - Explainability
+Every significant AI recommendation should be explainable.
+
+Reasoning shall remain reproducible wherever technically practical.
+
+Principle 4 - Traceability
+AI outputs shall record:
+
+model;
+
+version;
+
+prompt;
+
+evidence;
+
+reviewer;
+
+approval status.
+
+Principle 5 - Continuous Learning
+Institutional learning shall improve AI performance.
+
+AI shall never independently rewrite constitutional knowledge.
+
+Learning occurs only through governed review.
+
+Principle 6 - Vendor Neutrality
+No constitutional capability shall depend upon a single AI provider.
+
+Multi-model interoperability is mandatory.
+
+This extends the SSOT's multi-model and open architecture strategy. 
+
+
+Chapter 55 - Enterprise AI Workforce
+The constitutional AI workforce mirrors a professional consulting organisation.
+
+Executive Layer
+AI Managing Partner
+
+AI Chief Strategy Officer
+
+AI Chief Economist
+
+AI Chief Investment Officer
+
+AI Chief Knowledge Officer
+
+AI Chief Technology Officer
+
+AI Chief Risk Officer
+
+AI Chief Commercial Officer
+
+Purpose:
+
+Strategic judgement.
+
+Institutional coordination.
+
+Executive synthesis.
+
+Architecture Layer
+AI Enterprise Architect
+
+AI Solution Architect
+
+AI Data Architect
+
+AI Information Architect
+
+AI Integration Architect
+
+AI Security Architect
+
+AI Cloud Architect
+
+AI Automation Architect
+
+Purpose:
+
+Enterprise design.
+
+Standards.
+
+Architecture assurance.
+
+Intelligence Layer
+AI Country Analyst
+
+AI Infrastructure Analyst
+
+AI Investment Analyst
+
+AI PPP Analyst
+
+AI Financial Analyst
+
+AI Political Economy Analyst
+
+AI Sector Analyst
+
+AI DFI Analyst
+
+AI Procurement Analyst
+
+AI Trade Analyst
+
+Purpose:
+
+Generate intelligence.
+
+Knowledge Layer
+AI Knowledge Engineer
+
+AI Ontology Engineer
+
+AI Metadata Engineer
+
+AI Documentation Specialist
+
+AI Librarian
+
+Purpose:
+
+Institutional memory.
+
+Engineering Layer
+AI Software Engineer
+
+AI DevSecOps Engineer
+
+AI Data Engineer
+
+AI ML Engineer
+
+AI Automation Engineer
+
+AI Integration Engineer
+
+Purpose:
+
+Platform implementation.
+
+Governance Layer
+AI Quality Reviewer
+
+AI Constitutional Reviewer
+
+AI Evidence Reviewer
+
+AI Red Team
+
+AI Ethics Reviewer
+
+AI Security Reviewer
+
+Purpose:
+
+Challenge outputs.
+
+Prevent institutional drift.
+
+Chapter 56 - AI Collaboration Model
+Every significant activity should involve multiple AI perspectives.
+
+Illustrative constitutional workflow:
+
+Research AI
+
+↓
+
+Verification AI
+
+↓
+
+Domain Specialist AI
+
+↓
+
+Architecture AI
+
+↓
+
+Quality AI
+
+↓
+
+Red Team AI
+
+↓
+
+Human Reviewer
+
+↓
+
+Knowledge Repository
+
+No single AI shall become the sole source of institutional judgement.
+
+Chapter 57 - AI Orchestration Architecture
+The enterprise shall progressively implement orchestrated AI workflows.
+
+Layer 1
+Task Management
+
+Assigns work.
+
+Layer 2
+Workflow Coordination
+
+Sequences activities.
+
+Layer 3
+Specialist AI Agents
+
+Perform domain work.
+
+Layer 4
+Quality Assurance
+
+Validates outputs.
+
+Layer 5
+Knowledge Integration
+
+Updates institutional knowledge.
+
+Layer 6
+Executive Reporting
+
+Produces strategic outputs.
+
+The orchestration engine becomes the constitutional operating system for AI.
+
+Chapter 58 - Enterprise Memory Architecture
+Enterprise memory shall consist of six coordinated layers.
+
+Layer 1
+Conversation Memory
+
+Temporary.
+
+Layer 2
+Working Memory
+
+Current project.
+
+Layer 3
+Project Knowledge
+
+Individual workstreams.
+
+Layer 4
+Enterprise Knowledge
+
+Cross-workstream knowledge.
+
+Layer 5
+Constitutional Knowledge
+
+Enduring institutional knowledge.
+
+Layer 6
+Historical Archive
+
+Superseded but retained.
+
+Constitutional knowledge shall always override conversational memory.
+
+Chapter 59 - Prompt Governance Framework
+Prompts constitute executable institutional knowledge.
+
+Accordingly every constitutional prompt shall include:
+
+Purpose
+
+Authority
+
+Scope
+
+Inputs
+
+Constraints
+
+Expected Outputs
+
+Quality Criteria
+
+Review Status
+
+Version
+
+Dependencies
+
+Prompts become governed enterprise assets rather than disposable instructions.
+
+Chapter 60 - AI Validation Pipeline
+Every high-value AI output shall follow a constitutional validation pipeline.
+
+Prompt
+
+↓
+
+Retrieval
+
+↓
+
+Generation
+
+↓
+
+Evidence Validation
+
+↓
+
+Architecture Review
+
+↓
+
+Knowledge Review
+
+↓
+
+Quality Review
+
+↓
+
+Red Team Review
+
+↓
+
+Human Approval
+
+↓
+
+Publication
+
+↓
+
+Knowledge Integration
+This pipeline shall become mandatory for constitutional assets.
+
+Chapter 61 - AI Risk Management
+Constitutional AI risks include:
+
+Hallucination
+
+Bias
+
+Evidence Drift
+
+Prompt Drift
+
+Knowledge Drift
+
+Security Leakage
+
+Automation Errors
+
+Version Inconsistency
+
+Vendor Lock-in
+
+Model Obsolescence
+
+Each risk shall possess:
+
+Owner
+
+Probability
+
+Impact
+
+Mitigation
+
+Monitoring
+
+Review Frequency
+
+Chapter 62 - AI Maturity Framework
+Enterprise AI maturity shall be measured across six stages.
+
+Level	Description
+AI-0	No AI
+AI-1	Assisted Generation
+AI-2	Specialist AI
+AI-3	Orchestrated AI Teams
+AI-4	Enterprise AI Workforce
+AI-5	Autonomous Institutional Intelligence under Human Governance
+The constitutional objective is AI-5 while preserving human accountability.
+
+Chapter 63 - AI Performance Metrics
+Enterprise AI shall be evaluated using constitutional KPIs.
+
+Quality
+Evidence accuracy
+
+Consistency
+
+Architecture compliance
+
+Hallucination rate
+
+Productivity
+Time reduction
+
+Automation percentage
+
+Research throughput
+
+Knowledge reuse
+
+Governance
+Review compliance
+
+Audit completeness
+
+Approval rate
+
+Version integrity
+
+Strategic Value
+Decision quality
+
+Client impact
+
+Commercial value
+
+Knowledge growth
+
+Chapter 64 - Human-AI Partnership Model
+The constitutional operating principle is:
+
+Humans provide purpose, judgement, accountability and leadership.
+
+AI provides scale, speed, consistency and analytical augmentation.
+
+Neither is constitutionally complete without the other.
+
+Constitutional Review
+VF: The Enterprise AI Reference Model consolidates and extends the AI governance principles, lifecycle, role definitions and open, multi-model strategy already present within the SSOT into a comprehensive constitutional architecture.
+
+SR: The next major section should address Enterprise Security, Trust & Resilience Architecture, followed by Enterprise Performance Management, Quality Management, and finally the Constitutional Annexes. These remaining parts will complete Volume 0.
+
+At the current pace, there is still room to continue in this conversation. I will only tell you to open a new chat when it is genuinely required for context transfer, and I will stop when Volume 0 is complete rather than continuing beyond it.
+
+
+continue
+
+Volume 0 - The SCSIC Constitution
+Part XIV - Enterprise Security, Trust & Resilience Architecture (ESTRA)
+Chapter 65 - Constitutional Purpose
+Security is not a technology function.
+
+Security is an institutional capability.
+
+The constitutional objective is to preserve:
+
+trust;
+
+confidentiality;
+
+integrity;
+
+availability;
+
+continuity;
+
+institutional legitimacy.
+
+Security therefore extends beyond cybersecurity into governance, knowledge protection, AI assurance and organisational resilience.
+
+Chapter 66 - Constitutional Trust Model
+SCSIC shall operate according to a constitutional trust hierarchy.
+
+Institutional Mission
+
+↓
+
+Constitution
+
+↓
+
+Governance
+
+↓
+
+Evidence
+
+↓
+
+Knowledge
+
+↓
+
+Intelligence
+
+↓
+
+Advice
+
+↓
+
+Decision
+
+↓
+
+Public Trust
+Trust is accumulated slowly and can be lost rapidly.
+
+Accordingly, preservation of trust shall take precedence over speed of delivery whenever the two conflict.
+
+Chapter 67 - Enterprise Security Domains
+Security governance is organised into ten constitutional domains.
+
+Domain 1 - Constitutional Security
+Protects:
+
+mission;
+
+governance;
+
+institutional integrity;
+
+constitutional authority.
+
+Domain 2 - Information Security
+Protects:
+
+documents;
+
+databases;
+
+metadata;
+
+knowledge repositories;
+
+evidence.
+
+Domain 3 - AI Security
+Protects:
+
+prompts;
+
+model integrity;
+
+orchestration;
+
+AI governance;
+
+agent permissions.
+
+Domain 4 - Cybersecurity
+Protects:
+
+infrastructure;
+
+networks;
+
+endpoints;
+
+applications;
+
+cloud environments.
+
+Domain 5 - Operational Security
+Protects:
+
+processes;
+
+delivery;
+
+business operations;
+
+programme execution.
+
+Domain 6 - Commercial Security
+Protects:
+
+intellectual property;
+
+client confidentiality;
+
+commercial strategy;
+
+contractual information.
+
+Domain 7 - Human Security
+Protects:
+
+access rights;
+
+insider risk;
+
+succession;
+
+organisational continuity.
+
+Domain 8 - Supply Chain Security
+Protects:
+
+software dependencies;
+
+AI providers;
+
+technology vendors;
+
+research partners.
+
+Domain 9 - Physical Security
+Protects:
+
+facilities;
+
+equipment;
+
+storage;
+
+critical assets.
+
+Domain 10 - National Security Compliance
+Supports projects involving:
+
+governments;
+
+sovereign infrastructure;
+
+critical national infrastructure;
+
+development finance institutions.
+
+Chapter 68 - Zero Trust Constitutional Architecture
+The enterprise adopts a constitutional Zero Trust philosophy.
+
+No user, AI model, application or process is trusted automatically.
+
+Trust shall be continuously verified.
+
+Core principles include:
+
+Verify explicitly.
+
+Grant least privilege.
+
+Assume breach.
+
+Continuously monitor.
+
+Continuously review.
+
+Trust becomes dynamic rather than permanent.
+
+Chapter 69 - Information Classification Framework
+Every information asset shall receive a constitutional classification.
+
+Classification	Typical Access
+Public	Unrestricted
+Internal	SCSIC personnel and authorised AI
+Confidential	Approved workstream participants
+Restricted	Executive approval required
+Constitutional	Constitutional custodians only
+Every AI workflow shall inherit information classification rules.
+
+Chapter 70 - Identity & Access Governance
+Every participant-human or AI-shall possess a governed identity.
+
+Each identity shall define:
+
+authority;
+
+permissions;
+
+role;
+
+capability scope;
+
+review schedule;
+
+audit history.
+
+Identity is attached to roles rather than individuals wherever practical.
+
+Chapter 71 - Enterprise Resilience Framework
+Institutional resilience comprises six constitutional capabilities.
+
+Operational Resilience
+
+Knowledge Resilience
+
+Technology Resilience
+
+Cyber Resilience
+
+Commercial Resilience
+
+Leadership Resilience
+
+Failure of one capability shall not compromise institutional continuity.
+
+Chapter 72 - Business Continuity Architecture
+The enterprise shall maintain continuity plans covering:
+
+Constitution
+
+↓
+
+Governance
+
+↓
+
+Knowledge Repository
+
+↓
+
+AI Workforce
+
+↓
+
+Applications
+
+↓
+
+Infrastructure
+
+↓
+
+Commercial Operations
+
+↓
+
+Client Delivery
+
+↓
+
+Recovery
+
+The constitutional objective is graceful degradation rather than operational collapse.
+
+Chapter 73 - Disaster Recovery Principles
+Disaster recovery shall prioritise restoration in the following sequence.
+
+Constitutional Knowledge
+
+Governance Systems
+
+Enterprise Knowledge Repository
+
+AI Orchestration
+
+Intelligence Platforms
+
+Operational Systems
+
+Commercial Services
+
+Technology recovery shall always preserve knowledge continuity.
+
+This aligns with the disaster recovery engineering already developed within the Enterprise Engineering Framework.
+
+Chapter 74 - Constitutional Risk Architecture
+Institutional risks are grouped into twelve constitutional categories.
+
+Strategic
+
+Governance
+
+Financial
+
+Commercial
+
+Operational
+
+Knowledge
+
+Technology
+
+Cybersecurity
+
+Artificial Intelligence
+
+Legal
+
+Reputational
+
+Geopolitical
+
+Every risk shall maintain:
+
+Owner
+
+Likelihood
+
+Impact
+
+Risk Appetite
+
+Mitigation
+
+Residual Risk
+
+Review Frequency
+
+Linked Capabilities
+
+Chapter 75 - Trust Assurance Framework
+Institutional trust is continuously strengthened through:
+
+Evidence verification.
+
+Independent review.
+
+Architecture review.
+
+AI validation.
+
+Red team challenge.
+
+Quality assurance.
+
+Governance approval.
+
+Audit.
+
+Institutional learning.
+
+Trust therefore becomes a measurable enterprise capability rather than an assumption.
+
+Part XV - Enterprise Performance & Quality Management Framework
+Chapter 76 - Constitutional Philosophy
+Performance shall measure institutional capability rather than individual activity.
+
+The enterprise rewards:
+
+quality,
+
+reuse,
+
+automation,
+
+knowledge growth,
+
+decision impact,
+
+long-term value.
+
+Activity alone shall never be regarded as success.
+
+Chapter 77 - Enterprise Balanced Scorecard
+Performance is evaluated across six constitutional dimensions.
+
+Strategic Impact
+Measures:
+
+investment enabled;
+
+infrastructure supported;
+
+policy influence;
+
+client outcomes.
+
+Knowledge Capital
+Measures:
+
+verified knowledge created;
+
+reuse rate;
+
+evidence quality;
+
+ontology growth;
+
+knowledge graph expansion.
+
+Operational Excellence
+Measures:
+
+delivery speed;
+
+process efficiency;
+
+automation rate;
+
+error reduction.
+
+AI Capability
+Measures:
+
+orchestration maturity;
+
+validation compliance;
+
+hallucination rate;
+
+review effectiveness;
+
+AI utilisation.
+
+Commercial Sustainability
+Measures:
+
+recurring revenue;
+
+product adoption;
+
+advisory utilisation;
+
+licensing income;
+
+ecosystem partnerships.
+
+Institutional Health
+Measures:
+
+governance compliance;
+
+constitutional adherence;
+
+staff capability;
+
+AI capability;
+
+technical debt;
+
+knowledge debt.
+
+Chapter 78 - Constitutional Key Performance Indicators
+Every enterprise KPI shall satisfy five principles.
+
+Strategically relevant.
+
+Evidence based.
+
+Repeatable.
+
+Auditable.
+
+Actionable.
+
+KPIs that cannot influence decisions shall be retired.
+
+Chapter 79 - Enterprise Quality Management
+Quality shall be managed across five constitutional layers.
+
+Governance Quality
+
+Knowledge Quality
+
+Architecture Quality
+
+Operational Quality
+
+Delivery Quality
+
+Every major deliverable shall be reviewed independently before publication.
+
+Chapter 80 - Constitutional Review Gates
+Every constitutional asset shall pass successive quality gates.
+
+Draft
+
+↓
+
+Evidence Review
+
+↓
+
+Technical Review
+
+↓
+
+Knowledge Review
+
+↓
+
+Architecture Review
+
+↓
+
+AI Review
+
+↓
+
+Red Team Review
+
+↓
+
+Executive Approval
+
+↓
+
+Publication
+Lower-value operational artefacts may use simplified review paths, but constitutional assets require the full governance process.
+
+Chapter 81 - Continuous Improvement System
+Improvement is institutionalised rather than occasional.
+
+Every workstream shall maintain:
+
+Improvement Register
+
+Automation Register
+
+Knowledge Debt Register
+
+Technical Debt Register
+
+Architecture Debt Register
+
+Commercial Opportunity Register
+
+Innovation Backlog
+
+This extends the Technical Debt Register already defined within the SSOT into a broader constitutional improvement framework. 
+
+
+Chapter 82 - Institutional Learning Framework
+Every completed initiative shall generate three mandatory outputs.
+
+Operational Learning
+
+Strategic Learning
+
+Reusable Institutional Asset
+
+Projects that do not strengthen institutional capability are constitutionally incomplete.
+
+Constitutional Review
+VF: The Security, Trust, Resilience, Performance and Quality frameworks complete the enterprise governance architecture by integrating and expanding principles already established in the SSOT and Enterprise Engineering Framework into constitutional form.
+
+SR: The remaining section is the concluding Constitutional Annexes, comprising the constitutional glossary, enterprise principles catalogue, document taxonomy, RACI matrices, amendment procedures, maturity reference tables, acronyms, master index and constitutional compliance checklist. These annexes will formally complete Volume 0. At the present context size, we can still continue in this chat before a context transfer becomes necessary.
+
+
+continue
+
+Volume 0 - The SCSIC Constitution
+Part XVI - Constitutional Annexes
+Chapter 83 - Constitutional Principles Catalogue
+The following principles are recognised as permanent constitutional principles.
+
+Institutional Principles
+Mission before projects.
+
+Institutions before individuals.
+
+Long-term value before short-term optimisation.
+
+Public value and commercial sustainability are complementary.
+
+Stewardship over ownership.
+
+Knowledge Principles
+Truth before opinion.
+
+Evidence before recommendation.
+
+Knowledge before documentation.
+
+Reuse before recreation.
+
+One authoritative source for every fact.
+
+Every decision becomes institutional memory.
+
+Architecture Principles
+Capability before organisation.
+
+Architecture before technology.
+
+Platforms before applications.
+
+Standards before implementation.
+
+Modular by design.
+
+Vendor independent.
+
+API-first.
+
+Metadata-driven.
+
+AI Principles
+Human accountability.
+
+AI augmentation.
+
+Multi-model interoperability.
+
+Explainable outputs.
+
+Governed prompts.
+
+Evidence-based generation.
+
+Continuous validation.
+
+Continuous learning under governance.
+
+Commercial Principles
+Open-core where appropriate.
+
+Reusable intellectual property.
+
+Productise internal capabilities.
+
+Build once, deploy many times.
+
+Automate before hiring.
+
+Prefer open-source unless long-term value clearly justifies proprietary solutions.
+
+Chapter 84 - Constitutional Document Taxonomy
+Every enterprise document belongs to one constitutional class.
+
+Class	Purpose
+Constitution	Governing authority
+Standard	Enterprise rules
+Policy	Mandatory operating requirements
+Framework	Reusable methodology
+Architecture	Structural design
+Operating Manual	Execution guidance
+Playbook	Practical procedures
+Template	Standardised deliverable
+Register	Controlled records
+Database	Structured enterprise knowledge
+Intelligence Report	Decision support
+Advisory Report	Client recommendations
+Technical Specification	Engineering implementation
+Research Paper	Evidence generation
+Training Material	Capability development
+Each document class shall have standard metadata, ownership and review cycles.
+
+Chapter 85 - Enterprise RACI Framework
+Enterprise governance shall follow a standard RACI model.
+
+Role	Responsibility
+Responsible	Executes the work
+Accountable	Owns the outcome
+Consulted	Provides specialist input
+Informed	Receives updates
+Every constitutional workstream shall include a documented RACI matrix.
+
+Chapter 86 - Constitutional Amendment Procedure
+The Constitution shall evolve through controlled amendment rather than informal revision.
+
+Every amendment shall include:
+
+Amendment Identifier
+
+Date
+
+Sponsor
+
+Constitutional Articles Affected
+
+Justification
+
+Enterprise Impact Assessment
+
+Backward Compatibility Assessment
+
+Risk Assessment
+
+Approval Authority
+
+Effective Date
+
+Superseded Content
+
+Related Workstreams
+
+Historical constitutional versions shall remain permanently archived.
+
+Chapter 87 - Constitutional Compliance Framework
+Every major workstream shall complete a Constitutional Compliance Assessment before approval.
+
+Minimum assessment criteria include:
+
+Governance
+Constitutional alignment
+
+Decision authority
+
+Policy compliance
+
+Architecture
+Capability mapping
+
+Enterprise Architecture compliance
+
+Reuse assessment
+
+Knowledge
+Evidence quality
+
+Metadata completeness
+
+Knowledge integration
+
+AI
+Prompt governance
+
+Validation pipeline
+
+Human oversight
+
+Model independence
+
+Security
+Information classification
+
+Access governance
+
+Risk assessment
+
+Commercial
+Productisation opportunities
+
+Reusable assets
+
+Licensing potential
+
+A compliance score shall accompany every constitutional asset.
+
+Chapter 88 - Constitutional Maturity Reference
+Institutional maturity shall be assessed across eight dimensions.
+
+Dimension	Level 1	Level 5
+Governance	Ad hoc	Constitution-driven
+Knowledge	Documents	Knowledge Graph
+AI	Isolated tools	Enterprise AI Workforce
+Architecture	Project-centric	Enterprise-wide
+Security	Reactive	Trust-driven
+Operations	Manual	Highly automated
+Commercial	Services	Platform ecosystem
+Learning	Individual	Institutional
+This maturity model provides a common benchmark for future strategic planning.
+
+Chapter 89 - Constitutional Glossary
+Key constitutional terms shall have stable definitions.
+
+Capability - A permanent institutional ability independent of organisational structure.
+
+Constitution - The supreme governing document of SCSIC.
+
+Enterprise Asset - Any reusable artefact that strengthens institutional capability.
+
+Evidence - Information verified through an approved governance process.
+
+Intelligence - Analysed evidence supporting decision-making.
+
+Knowledge - Structured understanding preserved for reuse.
+
+Knowledge Graph - A semantic network linking enterprise entities and relationships.
+
+Ontology - The formal definition of enterprise concepts and relationships.
+
+Reference Architecture - The authoritative structural blueprint for all enterprise systems.
+
+Workstream - A governed programme of related activities producing defined outcomes.
+
+Chapter 90 - Acronyms
+Authoritative constitutional acronyms include:
+
+AI - Artificial Intelligence
+
+API - Application Programming Interface
+
+BNIPIP - Bangladesh National Investment & Project Intelligence Platform
+
+DFI - Development Finance Institution
+
+EARM - Enterprise AI Reference Model
+
+ECM - Enterprise Capability Model
+
+EIA - Enterprise Information Architecture
+
+EOM - Enterprise Operating Model
+
+ERA - Enterprise Reference Architecture
+
+ESTRA - Enterprise Security, Trust & Resilience Architecture
+
+KPI - Key Performance Indicator
+
+PPP - Public-Private Partnership
+
+RACI - Responsible, Accountable, Consulted, Informed
+
+RAG - Retrieval-Augmented Generation
+
+SCSIC - Saad Capital Strategic Intelligence Centre
+
+SSOT - Single Source of Truth
+
+Chapter 91 - Master Constitutional Index
+The Constitution governs the following permanent enterprise domains.
+
+Foundational Vision
+
+Constitutional Charter
+
+Constitutional Principles
+
+Enterprise Capability Model
+
+Enterprise Operating Model
+
+Constitutional Governance
+
+Enterprise Reference Architecture
+
+Master Handover Dossier
+
+Enterprise Information Architecture
+
+Enterprise Semantic Architecture
+
+Enterprise AI Reference Model
+
+Enterprise Security, Trust & Resilience
+
+Enterprise Performance & Quality
+
+Constitutional Annexes
+
+Every future volume shall map explicitly to one or more of these constitutional domains.
+
+Chapter 92 - Constitutional Closing Statement
+The purpose of this Constitution is not merely to govern documentation.
+
+Its purpose is to ensure that SCSIC becomes a permanent institution capable of preserving knowledge, generating trusted intelligence and continuously improving across generations of people, technologies and artificial intelligence.
+
+Every project completed under this Constitution shall leave the institution stronger than before.
+
+Every contributor shall act as a steward of institutional capability.
+
+Every decision shall strengthen the Enterprise Reference Architecture.
+
+Every reusable asset shall increase the value of the institution.
+
+Every lesson shall become knowledge.
+
+Every piece of knowledge shall improve future decisions.
+
+Through disciplined governance, enterprise architecture, evidence-based intelligence and responsible use of artificial intelligence, SCSIC shall operate as an enduring strategic intelligence institution whose value compounds over time.
+
+Constitutional Completion Review
+VF: Volume 0 now contains a complete constitutional framework covering institutional purpose, governance, enterprise architecture, operating model, capability model, information architecture, semantic architecture, AI architecture, security, resilience, performance, quality, onboarding, handover and constitutional annexes. It provides a coherent governing layer above the existing BNIPIP volumes and is consistent with the SSOT and Enterprise Engineering Framework.
+
+SR: Before designating Version 1.0 as final, one additional editorial pass is recommended to:
+
+harmonise terminology across all chapters;
+
+replace illustrative structures with formal diagrams (e.g. ArchiMate, BPMN, UML where appropriate);
+
+add cross-references between chapters and existing BNIPIP volumes;
+
+include a definitive volume dependency map and enterprise capability map;
+
+assign document identifiers, version numbering and publication metadata.
+
+These enhancements would elevate the document from publication quality to constitutional reference standard suitable for long-term governance.
+
+Volume 0 drafting is complete.
+
+There is still sufficient context remaining in this chat, so there is no need to open a new chat window yet.
+

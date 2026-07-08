@@ -1,0 +1,56 @@
+{
+  "total_ppp_projects_proposed": 80,
+  "key_ppp_opportunities": [
+    {
+      "opportunity": "Airport Terminal 3 O&M (Hazrat Shahjalal)",
+      "stage": "Transaction Advisory (IFC engaged)",
+      "potential_role": "Consortium formation, financial modelling, investor syndication, commercial due diligence",
+      "dfi_involvement": "IFC as transaction adviser",
+      "bnipip_priority": "Critical"
+    },
+    {
+      "opportunity": "Chattogram Bay Terminal",
+      "stage": "Pipeline/DPP",
+      "potential_role": "PPP transaction advisory, EPC consortium formation, equipment financing",
+      "dfi_involvement": "World Bank, ADB",
+      "bnipip_priority": "Critical"
+    },
+    {
+      "opportunity": "Central Creative Hub (Purbachal)",
+      "stage": "Concept/Planning",
+      "potential_role": "Real estate development, tech infrastructure, PPP structuring",
+      "dfi_involvement": "None identified",
+      "bnipip_priority": "High"
+    },
+    {
+      "opportunity": "Hospital PPPs (Specialised)",
+      "stage": "Policy announced",
+      "potential_role": "Hospital operations, diagnostic services, medical city development",
+      "dfi_involvement": "World Bank (health sector)",
+      "bnipip_priority": "High"
+    },
+    {
+      "opportunity": "Urban Infrastructure (Water/Sewerage/Flood)",
+      "stage": "Ongoing DFI pipeline",
+      "potential_role": "Feasibility studies, project preparation, procurement support, ESG compliance",
+      "dfi_involvement": "World Bank, ADB, AFD, KfW",
+      "bnipip_priority": "High"
+    },
+    {
+      "opportunity": "Economic Zones",
+      "stage": "Expansion",
+      "potential_role": "Utilities, digital infrastructure, worker accommodation, logistics, investment promotion",
+      "dfi_involvement": "JICA (Japanese zones)",
+      "bnipip_priority": "Medium"
+    }
+  ],
+  "ppp_policy_changes": [
+    "Strategic purchasing mandates in transport and health",
+    "Tk. 60,000 crore concessional lending via Bangladesh Bank for private participants",
+    "0% turnover tax for tech-based startups",
+    "15% VAT exemption for content creators and freelancers",
+    "PPP Authority strengthening with ADB/World Bank/IFC technical support"
+  ],
+  "evidence_classification": "VF",
+  "source": "Budget Speech FY2026-27 + PPP Office"
+}

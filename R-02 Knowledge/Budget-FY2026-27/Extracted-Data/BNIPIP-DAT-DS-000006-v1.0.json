@@ -1,0 +1,112 @@
+{
+  "multilateral_partners": [
+    {
+      "institution": "World Bank",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Governance",
+        "Infrastructure",
+        "Climate",
+        "Health",
+        "Education"
+      ],
+      "bnipip_relevance": "Primary DFI for project preparation and advisory"
+    },
+    {
+      "institution": "Asian Development Bank (ADB)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Transport",
+        "Energy",
+        "PPP",
+        "Urban Infrastructure",
+        "Railway"
+      ],
+      "bnipip_relevance": "Major infrastructure financier and PPP technical adviser"
+    },
+    {
+      "institution": "International Finance Corporation (IFC)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "PPP Transaction Advisory",
+        "Private Sector",
+        "Healthcare PPP"
+      ],
+      "bnipip_relevance": "Transaction adviser for Airport Terminal 3 PPP"
+    },
+    {
+      "institution": "Asian Infrastructure Investment Bank (AIIB)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Infrastructure",
+        "Energy",
+        "Transport"
+      ],
+      "bnipip_relevance": "Emerging infrastructure financier"
+    },
+    {
+      "institution": "Islamic Development Bank (IsDB)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Infrastructure",
+        "Social Development",
+        "Education"
+      ],
+      "bnipip_relevance": "Islamic finance instruments for infrastructure"
+    },
+    {
+      "institution": "European Investment Bank (EIB)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Climate",
+        "Infrastructure",
+        "Green Transition"
+      ],
+      "bnipip_relevance": "Climate finance and green infrastructure"
+    }
+  ],
+  "bilateral_partners": [
+    {
+      "institution": "JICA (Japan)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Transport (MRT)",
+        "Railway",
+        "Power",
+        "Port"
+      ],
+      "bnipip_relevance": "Largest bilateral — MRT, Matarbari port"
+    },
+    {
+      "institution": "AFD (France)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Urban Infrastructure",
+        "Climate",
+        "Railway"
+      ],
+      "bnipip_relevance": "Urban and climate financing"
+    },
+    {
+      "institution": "KfW (Germany)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Energy",
+        "Climate",
+        "Renewables"
+      ],
+      "bnipip_relevance": "Energy transition financing"
+    },
+    {
+      "institution": "UK Export Finance (UKEF)",
+      "active_in_bangladesh": "Yes",
+      "focus_sectors": [
+        "Infrastructure",
+        "Aviation"
+      ],
+      "bnipip_relevance": "Biman fleet financing"
+    }
+  ],
+  "evidence_classification": "VF",
+  "source": "Budget Speech + Strategic Prospectus + PPP Monitor"
+}

@@ -1,0 +1,142 @@
+[
+  {
+    "project": "Chattogram Bay Terminal",
+    "sector": "Maritime/Ports",
+    "status": "Pipeline",
+    "estimated_value_usd": "Multi-billion",
+    "financing_model": "PPP/GoB",
+    "dfi_alignment": "World Bank, ADB",
+    "opportunity_type": "EPC Consortium, Financial Advisory",
+    "bnipip_priority": "Critical"
+  },
+  {
+    "project": "Matarbari Deep Sea Port",
+    "sector": "Maritime/Ports",
+    "status": "Under Construction",
+    "estimated_value_usd": "Multi-billion",
+    "financing_model": "GoB/JICA",
+    "dfi_alignment": "JICA",
+    "opportunity_type": "Construction Supervision, Equipment Supply",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Patenga Container Terminal",
+    "sector": "Maritime/Ports",
+    "status": "Pipeline",
+    "estimated_value_usd": "High",
+    "financing_model": "PPP (Private Concession)",
+    "dfi_alignment": "ADB, IFC",
+    "opportunity_type": "PPP Transaction Advisory, O&M",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Laldiya Container Terminal",
+    "sector": "Maritime/Ports",
+    "status": "Pipeline",
+    "estimated_value_usd": "High",
+    "financing_model": "PPP",
+    "dfi_alignment": "ADB",
+    "opportunity_type": "PPP Advisory, Infrastructure Finance",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Dhirashram Inland Container Depot (ICD)",
+    "sector": "Logistics",
+    "status": "Proposed",
+    "estimated_value_usd": "Medium",
+    "financing_model": "PPP/GoB",
+    "dfi_alignment": "World Bank",
+    "opportunity_type": "Project Development, Rail Connectivity",
+    "bnipip_priority": "Medium"
+  },
+  {
+    "project": "Dhaka MRT Line 1",
+    "sector": "Mass Transit",
+    "status": "Under Construction",
+    "estimated_value_usd": "Multi-billion",
+    "financing_model": "GoB/JICA",
+    "dfi_alignment": "JICA",
+    "opportunity_type": "Technology Supply, Systems Integration",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Dhaka MRT Line 5 (Northern Route)",
+    "sector": "Mass Transit",
+    "status": "Pipeline",
+    "estimated_value_usd": "Multi-billion",
+    "financing_model": "GoB/ADB",
+    "dfi_alignment": "ADB",
+    "opportunity_type": "EPC, Financial Advisory, Technology",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Dhaka MRT Line 6 (Extension)",
+    "sector": "Mass Transit",
+    "status": "Operational/Extension",
+    "estimated_value_usd": "High",
+    "financing_model": "GoB/JICA",
+    "dfi_alignment": "JICA",
+    "opportunity_type": "Extension Works, Systems Upgrade",
+    "bnipip_priority": "Medium"
+  },
+  {
+    "project": "Dhaka-Chattogram Elevated Expressway",
+    "sector": "Road",
+    "status": "Under Construction",
+    "estimated_value_usd": "Multi-billion",
+    "financing_model": "PPP/GoB",
+    "dfi_alignment": "AIIB, ADB",
+    "opportunity_type": "EPC Consortium, PPP Advisory",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Second Jamuna Bridge",
+    "sector": "Bridge",
+    "status": "Pipeline",
+    "estimated_value_usd": "High",
+    "financing_model": "GoB",
+    "dfi_alignment": "World Bank, ADB",
+    "opportunity_type": "EPC, PMC, Project Finance",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Hazrat Shahjalal Airport Terminal 3 (O&M)",
+    "sector": "Aviation",
+    "status": "PPP Pipeline",
+    "estimated_value_usd": "High",
+    "financing_model": "PPP (O&M Concession)",
+    "dfi_alignment": "IFC (Transaction Adviser)",
+    "opportunity_type": "Consortium Formation, Financial Modelling, Investor Syndication",
+    "bnipip_priority": "Critical"
+  },
+  {
+    "project": "Biman Bangladesh Airlines Fleet Modernisation",
+    "sector": "Aviation",
+    "status": "Approved",
+    "estimated_value_tk_crore": "45,408",
+    "financing_model": "GoB (Capital Acquisition)",
+    "dfi_alignment": "UKEF",
+    "opportunity_type": "Aircraft Leasing, Maintenance Services, Financial Structuring",
+    "bnipip_priority": "High"
+  },
+  {
+    "project": "Cox's Bazar Airport Development",
+    "sector": "Aviation",
+    "status": "Under Construction",
+    "estimated_value_usd": "Medium",
+    "financing_model": "GoB",
+    "dfi_alignment": "None identified",
+    "opportunity_type": "Construction, Equipment, Tourism Integration",
+    "bnipip_priority": "Medium"
+  },
+  {
+    "project": "Dhaka-Cumilla Railway Chord Line",
+    "sector": "Railway",
+    "status": "Pipeline",
+    "estimated_value_usd": "High",
+    "financing_model": "GoB",
+    "dfi_alignment": "ADB, AFD",
+    "opportunity_type": "EPC, Project Management, Railway Systems",
+    "bnipip_priority": "High"
+  }
+]

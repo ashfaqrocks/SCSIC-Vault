@@ -1,0 +1,198 @@
+{
+  "main": {
+    "id": "f171b8c494f1259b",
+    "type": "split",
+    "children": [
+      {
+        "id": "d1b44e2afe055472",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b7bb33dc7bbda60",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "828e8906574c20cd",
+    "type": "split",
+    "children": [
+      {
+        "id": "a65b87b4ad206e7b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9bd195f819932ae3",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "503b5c89a7aca897",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a9e302ac6a35126b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1de6d83f393712ac",
+    "type": "split",
+    "children": [
+      {
+        "id": "105a8519627c1842",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bec2ffbbfb0a2cc6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "R-02 Knowledge/Budget-FY2026-27/KNW-INT-001-v1.0.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for KNW-INT-001-v1.0"
+            }
+          },
+          {
+            "id": "a18b38ed99b5ad99",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "R-02 Knowledge/Budget-FY2026-27/KNW-INT-001-v1.0.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from KNW-INT-001-v1.0"
+            }
+          },
+          {
+            "id": "6ca3d28f65fd8a23",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "3945d571f6aef5ae",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b2e72a273c72d4cf",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "R-02 Knowledge/Budget-FY2026-27/KNW-INT-001-v1.0.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of KNW-INT-001-v1.0"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "9bd195f819932ae3",
+  "lastOpenFiles": [
+    "New folder",
+    "Engineering",
+    "R-02 Knowledge/Budget-FY2026-27/KNW-INT-001-v1.0.md",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000007-v1.0.csv",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000004-v1.0.csv",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000003-v1.0.csv",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000009-v1.0.json",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000008-v1.0.json",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000007-v1.0.json",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000006-v1.0.json",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000005-v1.0.json",
+    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000004-v1.0.json",
+    "Z.AI outputs/SCSIC-Phase-1-Implementation-Plan.md"
+  ]
+}

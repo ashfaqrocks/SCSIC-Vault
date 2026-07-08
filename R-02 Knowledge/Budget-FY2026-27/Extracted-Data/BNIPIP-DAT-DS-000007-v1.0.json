@@ -1,0 +1,66 @@
+[
+  {
+    "category": "Corporate Tax",
+    "change": "Tax rate structure maintained for Tax Years 2026-27 to 2030-31 (stability signal)",
+    "impact": "Investor certainty",
+    "affected_sectors": "All",
+    "source": "Finance Bill FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "Turnover Tax",
+    "change": "0% turnover tax for tech-based startups",
+    "impact": "Significant — removes early-stage tax burden from tech companies",
+    "affected_sectors": "Technology, Startups, Digital Services",
+    "source": "Budget Speech FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "VAT",
+    "change": "15% VAT exemption for content creators and freelancers",
+    "impact": "Stimulates creative economy and digital exports",
+    "affected_sectors": "Creative Industries, Freelancing, Digital Exports",
+    "source": "Budget Speech FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "VAT",
+    "change": "Standard VAT rate maintained at 15% on imports (general rate)",
+    "impact": "Revenue stability; selective exemptions below",
+    "affected_sectors": "All imports",
+    "source": "Finance Bill FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "Income Tax",
+    "change": "Tax-free income threshold adjusted for individuals and HUFs",
+    "impact": "Personal tax relief",
+    "affected_sectors": "All individual taxpayers",
+    "source": "Finance Bill FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "Customs",
+    "change": "Comprehensive tariff schedule revision — see Customs Tariff 2026-27 for full HS code schedule",
+    "impact": "Varies by HS code — potential import cost changes for infrastructure materials",
+    "affected_sectors": "All import-dependent sectors",
+    "source": "Customs Tariff FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "Deregulation",
+    "change": "Comprehensive ease of doing business reforms (Chapter VIII of Budget Speech)",
+    "impact": "Reduced compliance burden for businesses",
+    "affected_sectors": "All",
+    "source": "Budget Speech FY2026-27",
+    "evidence_classification": "VF"
+  },
+  {
+    "category": "Stimulus",
+    "change": "Tk. 60,000 crore concessional lending facility via Bangladesh Bank",
+    "impact": "Low-cost capital for private sector participants in infrastructure and PPP",
+    "affected_sectors": "Infrastructure, PPP, Manufacturing, Export",
+    "source": "Budget Speech FY2026-27",
+    "evidence_classification": "VF"
+  }
+]

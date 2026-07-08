@@ -1,0 +1,98 @@
+[
+  {
+    "ministry_division": "Road Transport and Highways Division",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": "50",
+    "priority_sector": "Yes",
+    "key_focus": "EPC, PMC, ITS, toll-road PPP, expressways, bridges",
+    "source": "Budget Speech + CPD Analysis"
+  },
+  {
+    "ministry_division": "Local Government Division",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "Municipal infrastructure, water, sewerage, waste management, urban resilience, smart city, climate adaptation",
+    "source": "Budget Speech"
+  },
+  {
+    "ministry_division": "Ministry of Health and Family Welfare",
+    "allocation_tk_crore": "69,409",
+    "adp_increase_pct": "95.6",
+    "priority_sector": "Yes",
+    "key_focus": "Hospital PPPs, diagnostic centres, medical cities, medical colleges, health digitalisation, health tourism",
+    "source": "Budget Speech + Bangladesh Customs"
+  },
+  {
+    "ministry_division": "Ministry of Education",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "Education infrastructure, technical education, skills development, digital learning",
+    "source": "Budget Speech"
+  },
+  {
+    "ministry_division": "Bangladesh Railway",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "Rail logistics, station redevelopment, depot facilities, rolling stock, transit-oriented development, freight",
+    "source": "Budget Speech + CPD Analysis"
+  },
+  {
+    "ministry_division": "ICT Division",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "AI automation, citizen services, workflow automation, cybersecurity, data platforms, digital identity, procurement analytics",
+    "source": "Budget Speech"
+  },
+  {
+    "ministry_division": "Power and Energy Division",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "Power generation, renewable energy, grid modernisation, energy efficiency",
+    "source": "Budget Speech"
+  },
+  {
+    "ministry_division": "Ministry of Agriculture",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "Farmer Card digitisation, food security, crop diversification, fisheries, livestock",
+    "source": "Budget Speech"
+  },
+  {
+    "ministry_division": "Civil Aviation and Tourism",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "Airport Terminal 3 PPP (O&M), Biman fleet modernisation, Cox's Bazar airport, tourism infrastructure",
+    "source": "Budget Speech + Strategic Prospectus"
+  },
+  {
+    "ministry_division": "Planning Commission",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "No",
+    "key_focus": "ADP management, DPP approval, PPP pipeline coordination, development partner liaison",
+    "source": "Strategic Prospectus"
+  },
+  {
+    "ministry_division": "Economic Relations Division (ERD)",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "No",
+    "key_focus": "DFI coordination, external financing, sovereign borrowing, development partner engagement",
+    "source": "Strategic Prospectus"
+  },
+  {
+    "ministry_division": "PPP Authority",
+    "allocation_tk_crore": null,
+    "adp_increase_pct": null,
+    "priority_sector": "Yes",
+    "key_focus": "PPP pipeline management, transaction structuring, concession agreements, private sector engagement",
+    "source": "Budget Speech + PPP Monitor"
+  }
+]

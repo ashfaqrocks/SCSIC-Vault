@@ -1,0 +1,15 @@
+project,sector,status,estimated_value_usd,financing_model,dfi_alignment,opportunity_type,bnipip_priority
+Chattogram Bay Terminal,Maritime/Ports,Pipeline,Multi-billion,PPP/GoB,"World Bank, ADB","EPC Consortium, Financial Advisory",Critical
+Matarbari Deep Sea Port,Maritime/Ports,Under Construction,Multi-billion,GoB/JICA,JICA,"Construction Supervision, Equipment Supply",High
+Patenga Container Terminal,Maritime/Ports,Pipeline,High,PPP (Private Concession),"ADB, IFC","PPP Transaction Advisory, O&M",High
+Laldiya Container Terminal,Maritime/Ports,Pipeline,High,PPP,ADB,"PPP Advisory, Infrastructure Finance",High
+Dhirashram Inland Container Depot (ICD),Logistics,Proposed,Medium,PPP/GoB,World Bank,"Project Development, Rail Connectivity",Medium
+Dhaka MRT Line 1,Mass Transit,Under Construction,Multi-billion,GoB/JICA,JICA,"Technology Supply, Systems Integration",High
+Dhaka MRT Line 5 (Northern Route),Mass Transit,Pipeline,Multi-billion,GoB/ADB,ADB,"EPC, Financial Advisory, Technology",High
+Dhaka MRT Line 6 (Extension),Mass Transit,Operational/Extension,High,GoB/JICA,JICA,"Extension Works, Systems Upgrade",Medium
+Dhaka-Chattogram Elevated Expressway,Road,Under Construction,Multi-billion,PPP/GoB,"AIIB, ADB","EPC Consortium, PPP Advisory",High
+Second Jamuna Bridge,Bridge,Pipeline,High,GoB,"World Bank, ADB","EPC, PMC, Project Finance",High
+Hazrat Shahjalal Airport Terminal 3 (O&M),Aviation,PPP Pipeline,High,PPP (O&M Concession),IFC (Transaction Adviser),"Consortium Formation, Financial Modelling, Investor Syndication",Critical
+Biman Bangladesh Airlines Fleet Modernisation,Aviation,Approved,,GoB (Capital Acquisition),UKEF,"Aircraft Leasing, Maintenance Services, Financial Structuring",High
+Cox's Bazar Airport Development,Aviation,Under Construction,Medium,GoB,None identified,"Construction, Equipment, Tourism Integration",Medium
+Dhaka-Cumilla Railway Chord Line,Railway,Pipeline,High,GoB,"ADB, AFD","EPC, Project Management, Railway Systems",High

@@ -1,0 +1,55 @@
+{
+  "initiatives": [
+    {
+      "initiative": "Central Creative Hub (Purbachal)",
+      "type": "PPP Infrastructure",
+      "scale": "160 acres",
+      "description": "World-class facility for tech and creative sectors under PPP model",
+      "opportunity": "Real estate development, tech infrastructure management, PPP structuring",
+      "evidence_classification": "VF"
+    },
+    {
+      "initiative": "Farmer Card Programme",
+      "type": "Digital Public Service",
+      "scale": "42.5 lakh cardholders",
+      "description": "Digitised agricultural support and subsidy distribution platform",
+      "opportunity": "Fintech platform development, data management, payment processing",
+      "evidence_classification": "VF"
+    },
+    {
+      "initiative": "National Emergency Operation Centre (NEOC)",
+      "type": "Smart Government",
+      "scale": "National",
+      "description": "Central facility for disaster coordination and smart crisis management",
+      "opportunity": "Technology systems integration, disaster management consulting",
+      "evidence_classification": "VF"
+    },
+    {
+      "initiative": "eVAT Registration Automation",
+      "type": "Tax Digitalisation",
+      "scale": "National",
+      "description": "Automatic eVAT registration for businesses exceeding Tk. 50 lakh turnover",
+      "opportunity": "Tax technology, compliance software",
+      "evidence_classification": "VF"
+    }
+  ],
+  "tax_incentives": [
+    {
+      "incentive": "0% turnover tax for tech-based startups",
+      "target": "Tech startups, digital businesses",
+      "source": "Budget Speech"
+    },
+    {
+      "incentive": "15% VAT exemption for content creators and freelancers",
+      "target": "Freelancers, creative industry",
+      "source": "Budget Speech"
+    },
+    {
+      "incentive": "Tk. 60,000 crore concessional lending",
+      "target": "Private sector participants",
+      "source": "Budget Speech"
+    }
+  ],
+  "evidence_classification": "VF",
+  "source": "Budget Speech FY2026-27"
+}

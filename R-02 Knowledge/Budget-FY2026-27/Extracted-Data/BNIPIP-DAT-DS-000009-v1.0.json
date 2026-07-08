@@ -1,0 +1,45 @@
+{
+  "total_allocation_tk_crore": "69,409",
+  "budget_increase_pct": "95.6",
+  "strategic_shift": "Government transitioning from service provider to service buyer (strategic purchasing)",
+  "ppp_opportunities": [
+    {
+      "opportunity": "Hospital PPPs",
+      "description": "Private operation of specialised hospitals and primary care units",
+      "stage": "Policy announced",
+      "potential_value": "Very High"
+    },
+    {
+      "opportunity": "Medical Cities",
+      "description": "Integrated treatment, research, and specialised diagnostics in centralised hubs",
+      "stage": "Concept",
+      "potential_value": "Very High"
+    },
+    {
+      "opportunity": "Diagnostic Centres",
+      "description": "Private-sector expertise for national testing and screening services",
+      "stage": "Policy framework",
+      "potential_value": "High"
+    },
+    {
+      "opportunity": "Medical Colleges",
+      "description": "Private investment in medical education infrastructure",
+      "stage": "Policy framework",
+      "potential_value": "High"
+    },
+    {
+      "opportunity": "Healthcare Digitalisation",
+      "description": "Hospital AI systems, health data platforms, telemedicine",
+      "stage": "Early stage",
+      "potential_value": "High"
+    },
+    {
+      "opportunity": "Health Tourism",
+      "description": "Bangladesh positioned as future healthcare export industry",
+      "stage": "Strategic vision",
+      "potential_value": "Long-term"
+    }
+  ],
+  "evidence_classification": "VF",
+  "source": "Budget Speech FY2026-27 + Bangladesh Customs"
+}
