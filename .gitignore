@@ -1,0 +1,18 @@
+# Engineering runtime
+Engineering/venv/
+Engineering/n8n-data/
+*.log
+*.pid
+
+# AnythingLLM Vector Database (stored on G: for HDD speed)
+G:\SCSIC-LLM-Data/
+
+# Temporary or imported files (not part of the authoritative vault)
+staging/
+Archive/
+Z.AI outputs/
+
+# System junk
+.DS_Store
+Thumbs.db
+desktop.ini
