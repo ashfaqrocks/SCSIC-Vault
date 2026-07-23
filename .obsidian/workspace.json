@@ -4,17 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "d1b44e2afe055472",
+        "id": "2b25bdda4569020a",
         "type": "tabs",
         "children": [
           {
-            "id": "0b7bb33dc7bbda60",
+            "id": "36c08d57c832bd63",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "R-02 Knowledge/Ministries/Ministry Profiles.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Ministry Profiles"
             }
           }
         ]
@@ -181,18 +185,36 @@
   },
   "active": "9bd195f819932ae3",
   "lastOpenFiles": [
-    "New folder",
-    "Engineering",
+    "Untitled.md",
+    "Untitled 1.base",
+    "Untitled.base",
+    "R-02 Knowledge/Ministries/Ministry Profiles.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-Repository-Specifications-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-Review-Standards-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-QA-Framework-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-Governance-Framework-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-Document-Standards-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-Constitutional-Change-Process-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-ARB-Charter-v0.1.md",
+    "Z.AI-outputs/AI Collab & Architecture/SCSIC-Compliance-Framework-v0.1.md",
+    "Z.AI-outputs/SCSIC-Phase-1-Implementation-Plan.md",
+    "Z.AI-outputs/SCSIC-Continuation-Prompt-for-ChatGPT.md",
+    "Z.AI-outputs/chatgpt_project.json",
+    "Z.AI-outputs/Review-Template.md",
+    "Z.AI-outputs/BNIPIP-Budget-FY2026-27-Index.md",
+    "Z.AI-outputs/AnythingLLM-Workspace-Configuration.md",
+    "Z.AI-outputs/AI Collab & Architecture",
+    "Z.AI-outputs/00-extraction-summary.json",
+    "Z.AI-outputs",
+    "Scripts/anythingllm-document-sync/sync-all.ps1",
+    "Scripts/anythingllm-document-sync/anythingllm_loader/__pycache__/config.cpython-314.pyc",
+    "Scripts/anythingllm-document-sync/anythingllm_loader/__pycache__/anythingllm_api.cpython-314.pyc",
+    "Scripts/anythingllm-document-sync/anythingllm_loader/__pycache__/__init__.cpython-314.pyc",
+    "Scripts/anythingllm-document-sync/README.md",
+    "Scripts/anythingllm-document-sync/CLAUDE.md",
     "R-02 Knowledge/Budget-FY2026-27/KNW-INT-001-v1.0.md",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000007-v1.0.csv",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000004-v1.0.csv",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000003-v1.0.csv",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000009-v1.0.json",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000008-v1.0.json",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000007-v1.0.json",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000006-v1.0.json",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000005-v1.0.json",
-    "R-02 Knowledge/Budget-FY2026-27/Extracted-Data/BNIPIP-DAT-DS-000004-v1.0.json",
+    "Engineering/venv/Lib/site-packages/pip-26.1.2.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+    "Engineering/venv/Lib/site-packages/pip/_vendor/idna/LICENSE.md",
     "Z.AI outputs/SCSIC-Phase-1-Implementation-Plan.md"
   ]
 }

@@ -1,0 +1,69 @@
+{
+  "name": "SCSIC Mirror Sync (Robocopy)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [250, 300]
+    },
+    {
+      "parameters": {
+        "command": "robocopy \"G:\\SCSIC\" \"G:\\SCSIC-AnythingLLM-Mirror\" /MIR /XD \".git\" \"Engineering\" \"Scripts\" \"staging\" \"Archive\" \"Chatgpt\" \"Z.AI outputs\" /XF \"*.log\" \"*.pid\" \"*.lock\" /NP /NDL /NJH /NJS"
+      },
+      "id": "execute-shell",
+      "name": "Robocopy Mirror Sync",
+      "type": "n8n-nodes-base.executeShell",
+      "typeVersion": 1,
+      "position": [450, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "status",
+              "value": "{{ $node[\"Robocopy Mirror Sync\"].json[\"stdout\"] }}"
+            }
+          ]
+        }
+      },
+      "id": "set-status",
+      "name": "Set Status Output",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [650, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Robocopy Mirror Sync",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Robocopy Mirror Sync": {
+      "main": [
+        [
+          {
+            "node": "Set Status Output",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {},
+  "staticData": null,
+  "pinData": {},
+  "versionId": "1",
+  "triggerCount": 0
+}

@@ -1,0 +1,14 @@
+model_list:
+  - model_name: smart-agent
+    litellm_params:
+      model: openrouter/openrouter/free
+      api_key: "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"
+      rpm: 10
+  # FUTURE TIERS (Uncomment when credits acquired)
+  # - model_name: smart-agent
+  #   litellm_params:
+  #     model: vertex_ai/gemini-1.5-flash
+  #     vertex_project: "your-gcp-project"
+  #     vertex_location: "us-central1"
+router_settings:
+  routing_strategy: cost-based-routing

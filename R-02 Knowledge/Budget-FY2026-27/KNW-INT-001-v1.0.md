@@ -58,10 +58,26 @@ The FY2026-27 budget represents a structural pivot from debt-driven public mega-
 
 ## Evidence Gaps (EG)
 
-- **EG-001**: Exact Ministry/Division allocation figures require manual extraction from Table 5 (Budget Speech Annex). The narrative text provides directional data but not the complete matrix.
-- **EG-002**: Full Customs Tariff schedule (44,242 lines) requires a dedicated batch extraction process. The current extraction covers policy-level intelligence only.
-- **EG-003**: Specific DFI project-level funding commitments require cross-referencing individual DFI project databases.
-- **EG-004**: Project-level DPP (Development Project Proposal) status for each flagship project requires PPP Authority and Planning Commission verification.
+### EG-001: Exact Ministry/Division Allocation Figures
+- **Status**: Active (Deferred to Phase 2)
+- **Details**: The narrative text provides directional data but not the complete matrix.
+- **Action Required**: Manual extraction of Table 5 (Budget Speech Annex) is required. This is a low-priority enhancement as the narrative data suffices for Phase 1 intelligence.
+
+### EG-002: Full Customs Tariff Schedule
+- **Status**: ✅ RESOLVED (2026-07-09)
+- **Resolution**: The 44,242-line Customs Tariff schedule has been successfully extracted via the batch processing script.
+- **Dataset**: `BNIPIP-DAT-DS-000010-v1.0.json` and `.csv` (HS Codes, Descriptions, CD, SD, VAT, AIT, RD, AT, TTI) are now indexed in `R-02 Knowledge/Budget-FY2026-27/Extracted-Data/`.
+- **Remaining Action**: Periodic re-runs will be required when the tariff schedule is updated in future budget cycles.
+
+### EG-003: DFI Project-Level Funding Commitments
+- **Status**: Active (Deferred to Phase 1)
+- **Details**: Specific DFI funding amounts require cross-referencing individual DFI project databases.
+- **Action Required**: Current alignment mapping is sector-level (VF). Project-level validation will require API access or manual reconciliation with DFI portals.
+
+### EG-004: Project-Level DPP Status
+- **Status**: Active (Deferred to Phase 1)
+- **Details**: Project-level DPP (Development Project Proposal) status for each flagship project requires PPP Authority and Planning Commission verification.
+- **Action Required**: The `03-flagship-projects.json` dataset contains status fields (`Pipeline`, `Under Construction`, etc.), but real-time DPP status updates will require integration with the n8n automation pipeline.
 
 ## Next Actions (CW)
 
