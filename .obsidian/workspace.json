@@ -4,21 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "2b25bdda4569020a",
+        "id": "7e27404a16df5238",
         "type": "tabs",
         "children": [
           {
-            "id": "36c08d57c832bd63",
+            "id": "e7af2ce90cb4aaa9",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "R-02 Knowledge/Ministries/Ministry Profiles.md",
-                "mode": "source",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Ministry Profiles"
+              "title": "New tab"
             }
           }
         ]
@@ -185,10 +181,16 @@
   },
   "active": "9bd195f819932ae3",
   "lastOpenFiles": [
+    "R-02 Knowledge/Governance/Decisions/OPS-DEC-004.md",
+    "R-02 Knowledge/Governance/Decisions/OPS-DEC-003.md",
+    "R-02 Knowledge/Governance/Decisions/OPS-DEC-004.md.md",
+    "R-02 Knowledge/Governance/Decisions/OPS-DEC-003.md.md",
+    "R-02 Knowledge/Ministries/Ministry Profiles.md",
+    "R-02 Knowledge/Governance/Decisions",
+    "R-02 Knowledge/Governance",
     "Untitled.md",
     "Untitled 1.base",
     "Untitled.base",
-    "R-02 Knowledge/Ministries/Ministry Profiles.md",
     "Z.AI-outputs/AI Collab & Architecture/SCSIC-Repository-Specifications-v0.1.md",
     "Z.AI-outputs/AI Collab & Architecture/SCSIC-Review-Standards-v0.1.md",
     "Z.AI-outputs/AI Collab & Architecture/SCSIC-QA-Framework-v0.1.md",
@@ -208,8 +210,6 @@
     "Z.AI-outputs",
     "Scripts/anythingllm-document-sync/sync-all.ps1",
     "Scripts/anythingllm-document-sync/anythingllm_loader/__pycache__/config.cpython-314.pyc",
-    "Scripts/anythingllm-document-sync/anythingllm_loader/__pycache__/anythingllm_api.cpython-314.pyc",
-    "Scripts/anythingllm-document-sync/anythingllm_loader/__pycache__/__init__.cpython-314.pyc",
     "Scripts/anythingllm-document-sync/README.md",
     "Scripts/anythingllm-document-sync/CLAUDE.md",
     "R-02 Knowledge/Budget-FY2026-27/KNW-INT-001-v1.0.md",
